@@ -1,0 +1,22 @@
+{
+  "name": "@nikomarinovic/icon-vault",
+  "version": "1.0.0",
+  "description": "A curated collection of SVG icons for developers, tools, technologies, and brands.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nikomarinovic/icon-vault.git"
+  },
+  "homepage": "https://icon-vault.netlify.app/",
+  "bugs": {
+    "url": "https://github.com/nikomarinovic/icon-vault/issues"
+  },
+  "files": [
+    "icons/**/*.svg",
+    "LICENSE",
+    "README.md"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}

@@ -21,6 +21,28 @@
   <a href="#contributors">Contributors</a>
 </p>
 
+## Install the icons
+
+IconVault is also available as an npm package through GitHub Packages. It contains the original SVG files organized by category.
+
+```sh
+npm install @nikomarinovic/icon-vault
+```
+
+To use the files from a project, import an SVG path supported by your bundler:
+
+```js
+import reactIcon from '@nikomarinovic/icon-vault/icons/frameworks/react.svg';
+```
+
+GitHub Packages requires authentication to install packages. Create a GitHub personal access token (classic) with `read:packages`, then authenticate npm once:
+
+```sh
+npm login --scope=@nikomarinovic --auth-type=legacy --registry=https://npm.pkg.github.com
+```
+
+Use your GitHub username when prompted and the token as the password. After that, install the package with the command above. The repository includes an `.npmrc` that routes this scope to GitHub Packages.
+
 ---
 
 <a name="popular-icons"></a>
